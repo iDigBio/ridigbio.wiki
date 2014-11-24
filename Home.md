@@ -27,8 +27,10 @@ Results returned:
 
 * Rows named "1", "2", etc
 * Place UUID in row as a column, always present, user can't turn off
-* Allow users to specify column names and pull dwc:country from data list and county from indexTerms list. Why? I imagine at some point indexTerms will be cleaned data and data will be original. This will let people choose. Also, don't have to modify the API returns now with fancy logic to drop some but not all namespace prefixes in the data list. More work on my side to concat indexTerms and data terms though.
-* Alter API to take parameter "fields" which is just a flat list of terms either from indexTerms list or data list.
+* Allow users to specify column names and pull dwc:country from data list and county from indexTerms list. Why? I imagine at some point indexTerms will be cleaned data and data will be original. This will let people choose. Also, don't have to modify the API returns now with fancy logic to drop some but not all namespace prefixes in the data list. More work on my side to concat indexTerms and data terms though. I assume indexed terms will continue to be un-namespaced
+* Alter API to take parameter "fields" which is just a flat list of terms either from indexTerms list or data list and return only those fields.
+* No "fields" parameter means return some default set, proposed: occur ID, ins code, collection code, catalog number, genus, species, scientific name, date collected, lat, long -> Enough for most people and skips the verbatium and text fields which are chunky. (Only slightly afraid of people thinking this means that this is all iDigBio has in it...)
+* Support fields=all to return everything known.
 
 
  

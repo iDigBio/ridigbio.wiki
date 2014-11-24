@@ -1,4 +1,4 @@
-Notes on design:
+# Notes on design #
 
 Function names:
 
@@ -58,7 +58,8 @@ Haven't thought about it.
 Bunch of other metadata resources
 
 The other APIs provide access to a some other stuff, taxa, organizations, field names, etc. Probably we should do the same, decision to be made whether that's a bare list of everything or searchable. Taxa is probably the first one to consider and I assume that can be done off ES and added to the search API easily.
+
 Tests:
 
-Yes. Look @ Francois's stuff for JSON definitions between Python and R
+Look @ Francois's stuff for JSON definitions between Python and R
 

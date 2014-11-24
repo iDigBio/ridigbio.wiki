@@ -10,8 +10,8 @@ Query Objects:
 
 Let's do objects but let's make people generate valid idigbio query JSON for now. That way everyone's code will be making query objects and if we want to help making query object easier later, we're not going to have to re-spec the idigSearch method to take a query object instead of a list/JSON. EG:
 
-> query <= idigQuery(text='{"family": ["asteraceae","fagaceae"]}')
-> results <= idigSearch(query)
+    query <= idigQuery(text='{"family": ["asteraceae","fagaceae"]}')
+    results <= idigSearch(query)
 
 It's more clunky than I'd like but it keeps things tied directly to the API, is simple for us to impliment (just call jsonlite::toJSON) and if we want to add convenince methods for building queries, no existing code will need to change.
 

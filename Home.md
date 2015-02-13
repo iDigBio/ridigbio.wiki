@@ -6,7 +6,7 @@
     function idig_search(rq="", query=FALSE, sort=FALSE, limit=0, offset=0, fields=c(..), max_items=100000)
     function idig_media(mq="", rq="", query=FALSE, sort=FALSE, limit=0, offset=0, fields=c(..), max_items)
     function idig_toprecords(rq="", fields=c("scientificname"), count=10)
-    function idig_topmedia(mq="", fields=c("scientificname"), count=10
+    function idig_topmedia(mq="", rq="", fields=c("scientificname"), count=10
     function idig_count(rq="")
     function idig_metafields()
 
